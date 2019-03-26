@@ -23,7 +23,8 @@ Swift have requested:
 * Some users require read-only access
 * The swift project database is quite large and we have added in some additional sorting features to make the data more accessible.
 * The database will not allow deletion of items that have other elements depending on them e.g. to delete a work package you must first reassign the corresponding tasks and deliverables.
-* Filtering the database (**not yet implemented**) we're currently looking at methods to filter the database for users that are leaders for multiple work packages.   
+* Filtering the database (**not yet implemented**) we're currently looking at methods to filter the database for users that are leaders for multiple work packages.
+* SWIFT tool has DOI and License and can be added as an open source product as a project outcome.   
 
 ## Possible additional features:
 
