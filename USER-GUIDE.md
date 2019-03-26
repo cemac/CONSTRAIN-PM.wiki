@@ -11,7 +11,6 @@ This the SWIFT PM tool with the swift project data and logo's removed. Some dumm
 * We have the capacity to have initial data populated from csv or excel spreadsheet.
 * Data is can be set to automatically be backed up daily and reformatted back to csv, excel or MS-Access. If a storage location is provided it would be possible to automatically place there for the project management team to view.
 * No user details such as emails are stored at the moment (compliance with GDPR considered).
-*
 
 ## Notes on current set up.
 
