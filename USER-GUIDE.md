@@ -4,7 +4,7 @@
 
 The Constrain PM test tool is a Python flask web application interface for a SQL database hosted on Heroku at [https://constrain-test.herokuapp.com](https://constrain-test.herokuapp.com).
 
-This the SWIFT PM tool with the swift project data and logo's removed. Some dummy data and users have been added to populate the site.
+This is the SWIFT PM tool with the swift project data and logo's removed. Some dummy data and users have been added to populate the site.
 
 ## General features:
 
